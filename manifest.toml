@@ -7,7 +7,7 @@ name = "Zipline"
 description.en = "ShareX/file upload server"
 description.fr = "Serveur de téléchargement ShareX/fichier"
 
-version = "4.8.4~ynh1"
+version = "4.8.5~ynh1"
 
 maintainers = []
 
@@ -44,8 +44,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/diced/zipline/archive/refs/tags/v4.8.4.tar.gz"
-    sha256 = "4185587a42bc30f5bc6d513f44d726eaf70d3db809aeef9ad999136e37745c2d"
+    url = "https://github.com/diced/zipline/archive/refs/tags/v4.8.5.tar.gz"
+    sha256 = "d4ff89eacb2e05baf103a78ddfcefc06c9cc9bc00f3b7222ee08cd89b3aa1be7"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
